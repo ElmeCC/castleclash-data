@@ -1,0 +1,782 @@
+{
+  "ALBUM_1": {
+    "emoji": "🎆",
+    "name_fr": "En route pour la nouvelle année",
+    "name_en": "Embark on a New Year",
+    "cards": {
+      "CARD_1": {
+        "fr": "Cloche matinale de la ville royale",
+        "en": "Royal City Morning Bell",
+        "star": 1
+      },
+      "CARD_2": {
+        "fr": "Ouvrir le calendrier",
+        "en": "Open Calendar",
+        "star": 1
+      },
+      "CARD_3": {
+        "fr": "Parchemin des souhaits",
+        "en": "Wishing Parchment",
+        "star": 1
+      },
+      "CARD_4": {
+        "fr": "Préparer ses bagages",
+        "en": "Pack Your Bags",
+        "star": 1
+      },
+      "CARD_5": {
+        "fr": "Polir l'épée",
+        "en": "Polish the Sword",
+        "star": 1
+      },
+      "CARD_6": {
+        "fr": "Enfiler la cape",
+        "en": "Put on the Cloak",
+        "star": 1
+      },
+      "CARD_7": {
+        "fr": "Ouverture des portes",
+        "en": "Gate Newly Opened",
+        "star": 1
+      },
+      "CARD_8": {
+        "fr": "Cor de l'aube",
+        "en": "Horn of Dawn",
+        "star": 2
+      },
+      "CARD_9": {
+        "fr": "Lame sacrée du serment",
+        "en": "Oath Sacred Blade",
+        "star": 2
+      }
+    }
+  },
+  "ALBUM_2": {
+    "emoji": "🧺",
+    "name_fr": "Marché de la ville royale",
+    "name_en": "Royal City Market",
+    "cards": {
+      "CARD_1": {
+        "fr": "Caisse de fruits",
+        "en": "Crate of Fruits",
+        "star": 1
+      },
+      "CARD_2": {
+        "fr": "Pain cuit au four",
+        "en": "Oven-baked Bread",
+        "star": 1
+      },
+      "CARD_3": {
+        "fr": "Petit bouquet d'herbes",
+        "en": "Small Herb Bundle",
+        "star": 1
+      },
+      "CARD_4": {
+        "fr": "Pot de miel",
+        "en": "Honey Pot",
+        "star": 1
+      },
+      "CARD_5": {
+        "fr": "Étal du forgeron",
+        "en": "Blacksmith Stall",
+        "star": 1
+      },
+      "CARD_6": {
+        "fr": "Panier d'herbes",
+        "en": "Herb Basket",
+        "star": 1
+      },
+      "CARD_7": {
+        "fr": "Commerce de l'or",
+        "en": "Gold Trading",
+        "star": 2
+      },
+      "CARD_8": {
+        "fr": "Barde",
+        "en": "Bard",
+        "star": 2
+      },
+      "CARD_9": {
+        "fr": "Chariot bien chargé",
+        "en": "Fully Loaded Carriage",
+        "star": 2
+      }
+    }
+  },
+  "ALBUM_3": {
+    "emoji": "🏰",
+    "name_fr": "Renouveau du château",
+    "name_en": "Castle Renewal",
+    "cards": {
+      "CARD_1": {
+        "fr": "Polir le chandelier",
+        "en": "Polish Candlestick",
+        "star": 1
+      },
+      "CARD_2": {
+        "fr": "Déployer la tapisserie",
+        "en": "Lay Out Tapestry",
+        "star": 1
+      },
+      "CARD_3": {
+        "fr": "Changer la bannière",
+        "en": "Change Banner",
+        "star": 1
+      },
+      "CARD_4": {
+        "fr": "Réparer la porte en bois",
+        "en": "Repair Wood Door",
+        "star": 1
+      },
+      "CARD_5": {
+        "fr": "Disposer l'armure",
+        "en": "Place Armor",
+        "star": 1
+      },
+      "CARD_6": {
+        "fr": "Balayer les marches de pierre",
+        "en": "Sweep Stone Steps",
+        "star": 2
+      },
+      "CARD_7": {
+        "fr": "Lumière à travers les croisillons",
+        "en": "Light Through Lattice",
+        "star": 2
+      },
+      "CARD_8": {
+        "fr": "Dresser la longue table",
+        "en": "Long Table Setup",
+        "star": 3
+      },
+      "CARD_9": {
+        "fr": "Nouveau visage du château",
+        "en": "Castle's New Look",
+        "star": 3
+      }
+    }
+  },
+  "ALBUM_4": {
+    "emoji": "📚",
+    "name_fr": "Bibliothèque des arcanes",
+    "name_en": "Arcane Library",
+    "cards": {
+      "CARD_1": {
+        "fr": "Porte de livres sous l'arche de pierre",
+        "en": "Stone Arch Book Gate",
+        "star": 1
+      },
+      "CARD_2": {
+        "fr": "Bibliothèque tournante",
+        "en": "Rotating Bookshelf",
+        "star": 1
+      },
+      "CARD_3": {
+        "fr": "Carte ancienne",
+        "en": "Ancient Map",
+        "star": 1
+      },
+      "CARD_4": {
+        "fr": "Codex aux motifs de dragon",
+        "en": "Dragon-Patterned Codex",
+        "star": 2
+      },
+      "CARD_5": {
+        "fr": "Lettre cachetée de cire",
+        "en": "Wax-sealed Letter",
+        "star": 2
+      },
+      "CARD_6": {
+        "fr": "Pointe de plume",
+        "en": "Quill Nib",
+        "star": 2
+      },
+      "CARD_7": {
+        "fr": "Pages lumineuses",
+        "en": "Glowing Pages",
+        "star": 2
+      },
+      "CARD_8": {
+        "fr": "Esprit gardien du pavillon",
+        "en": "Pavilion-Guarding Spirit",
+        "star": 2
+      },
+      "CARD_9": {
+        "fr": "Emprunter des parchemins",
+        "en": "Borrow Scrolls",
+        "star": 3
+      }
+    }
+  },
+  "ALBUM_5": {
+    "emoji": "🏺",
+    "name_fr": "Atelier du potier",
+    "name_en": "Potter's Workshop",
+    "cards": {
+      "CARD_1": {
+        "fr": "Pétrir l'argile",
+        "en": "Knead Clay",
+        "star": 1
+      },
+      "CARD_2": {
+        "fr": "Faire tourner le tour de potier",
+        "en": "Spin Potter's Wheel",
+        "star": 1
+      },
+      "CARD_3": {
+        "fr": "Façonner l'anse",
+        "en": "Pinch Out the Handle",
+        "star": 1
+      },
+      "CARD_4": {
+        "fr": "Emblème gravé",
+        "en": "Carved Emblem",
+        "star": 2
+      },
+      "CARD_5": {
+        "fr": "Mélanger les couleurs de glaçure",
+        "en": "Mix Glaze Colors",
+        "star": 2
+      },
+      "CARD_6": {
+        "fr": "Les flammes du four s'élèvent",
+        "en": "Furnace Flames Rise",
+        "star": 2
+      },
+      "CARD_7": {
+        "fr": "Tasse en céramique tout juste cuite",
+        "en": "Freshly Fired Ceramic Cup",
+        "star": 2
+      },
+      "CARD_8": {
+        "fr": "Vase aux écailles de dragon",
+        "en": "Dragon Scale Vase",
+        "star": 3
+      },
+      "CARD_9": {
+        "fr": "Vitrine de l'atelier",
+        "en": "Workshop Display",
+        "star": 4
+      }
+    }
+  },
+  "ALBUM_6": {
+    "emoji": "🏉",
+    "name_fr": "Rugby du royaume",
+    "name_en": "Kingdom Rugby",
+    "cards": {
+      "CARD_1": {
+        "fr": "Casque du royaume",
+        "en": "Kingdom Helmet",
+        "star": 1
+      },
+      "CARD_2": {
+        "fr": "Entrée des équipes",
+        "en": "Team Entrance",
+        "star": 1
+      },
+      "CARD_3": {
+        "fr": "Formation du coup d'envoi",
+        "en": "Kickoff Formation",
+        "star": 1
+      },
+      "CARD_4": {
+        "fr": "Course avec le ballon",
+        "en": "Ball Carry",
+        "star": 2
+      },
+      "CARD_5": {
+        "fr": "Longue passe",
+        "en": "Deep Pass",
+        "star": 2
+      },
+      "CARD_6": {
+        "fr": "Réception en touche",
+        "en": "Sideline Catch",
+        "star": 2
+      },
+      "CARD_7": {
+        "fr": "Essai",
+        "en": "Touchdown",
+        "star": 3
+      },
+      "CARD_8": {
+        "fr": "Acclamations des tribunes",
+        "en": "Cheer from the Stand",
+        "star": 3
+      },
+      "CARD_9": {
+        "fr": "Couronnement du vainqueur",
+        "en": "The Winner Is Crowned",
+        "star": 4
+      }
+    }
+  },
+  "ALBUM_7": {
+    "emoji": "🍗",
+    "name_fr": "Festin entre amis",
+    "name_en": "Friends Feast",
+    "cards": {
+      "CARD_1": {
+        "fr": "Ouvrir la porte du banquet",
+        "en": "Push Banquet Door",
+        "star": 1
+      },
+      "CARD_2": {
+        "fr": "Autour de la longue table",
+        "en": "Around the Long Table",
+        "star": 1
+      },
+      "CARD_3": {
+        "fr": "Découper le poulet rôti",
+        "en": "Cut Roast Chicken",
+        "star": 1
+      },
+      "CARD_4": {
+        "fr": "Remplir les verres de vin",
+        "en": "Fill with Wine",
+        "star": 2
+      },
+      "CARD_5": {
+        "fr": "Mélodie du barde",
+        "en": "Bardic Melody",
+        "star": 2
+      },
+      "CARD_6": {
+        "fr": "Échiquier",
+        "en": "Chess Board",
+        "star": 2
+      },
+      "CARD_7": {
+        "fr": "Toast de bénédiction",
+        "en": "Toast of Blessings",
+        "star": 2
+      },
+      "CARD_8": {
+        "fr": "Plaisanteries au coin du feu",
+        "en": "Fireside Banter",
+        "star": 3
+      },
+      "CARD_9": {
+        "fr": "Adieux après le banquet",
+        "en": "Saying goodbye after the banquet",
+        "star": 4
+      }
+    }
+  },
+  "ALBUM_8": {
+    "emoji": "🌹",
+    "name_fr": "Saint-Valentin des roses",
+    "name_en": "Rose Valentine's Day",
+    "cards": {
+      "CARD_1": {
+        "fr": "Arche de roses",
+        "en": "Rose Arch",
+        "star": 1
+      },
+      "CARD_2": {
+        "fr": "Gemmes en forme de cœur",
+        "en": "Heart-shaped Gems",
+        "star": 1
+      },
+      "CARD_3": {
+        "fr": "Bouquet enrubanné",
+        "en": "Ribbon Bouquet",
+        "star": 2
+      },
+      "CARD_4": {
+        "fr": "Lettre d'amour cachetée de cire",
+        "en": "Wax-Sealed Love Letter",
+        "star": 2
+      },
+      "CARD_5": {
+        "fr": "Bal des amoureux",
+        "en": "Couples' Ball",
+        "star": 2
+      },
+      "CARD_6": {
+        "fr": "Balcon au clair de lune",
+        "en": "Moonlit Balcony",
+        "star": 2
+      },
+      "CARD_7": {
+        "fr": "Rencontre dans le jardin",
+        "en": "Meeting in the Garden",
+        "star": 3
+      },
+      "CARD_8": {
+        "fr": "Offrir un gage",
+        "en": "Give a Token",
+        "star": 3
+      },
+      "CARD_9": {
+        "fr": "Serment sous les étoiles",
+        "en": "Starlight Oath",
+        "star": 4
+      }
+    }
+  },
+  "ALBUM_9": {
+    "emoji": "🎉",
+    "name_fr": "Défilé de la ville royale",
+    "name_en": "Royal City Parade",
+    "cards": {
+      "CARD_1": {
+        "fr": "Fanions de fête",
+        "en": "Celebration Pennants",
+        "star": 2
+      },
+      "CARD_2": {
+        "fr": "Masque bordé d'or",
+        "en": "Gold-rimmed Mask",
+        "star": 2
+      },
+      "CARD_3": {
+        "fr": "Tambours du défilé",
+        "en": "Parade Drum Corps",
+        "star": 2
+      },
+      "CARD_4": {
+        "fr": "Chariot fleuri",
+        "en": "Flower Carriage",
+        "star": 2
+      },
+      "CARD_5": {
+        "fr": "Spectacle de rue",
+        "en": "Street Performance",
+        "star": 2
+      },
+      "CARD_6": {
+        "fr": "Cape aux plumes colorées",
+        "en": "Colorful Feather Cloak",
+        "star": 3
+      },
+      "CARD_7": {
+        "fr": "Foule en liesse",
+        "en": "Cheering Crowd",
+        "star": 3
+      },
+      "CARD_8": {
+        "fr": "Papier magique",
+        "en": "Magic Paper",
+        "star": 3
+      },
+      "CARD_9": {
+        "fr": "Feux d'artifice aux portes",
+        "en": "Gate Fireworks",
+        "star": 4
+      }
+    }
+  },
+  "ALBUM_10": {
+    "emoji": "🌱",
+    "name_fr": "Préparatifs du printemps",
+    "name_en": "Prep Before Spring",
+    "cards": {
+      "CARD_1": {
+        "fr": "Ranger la robe épaisse",
+        "en": "Keep Thick Robe",
+        "star": 2
+      },
+      "CARD_2": {
+        "fr": "Faire sécher la cape",
+        "en": "Dry the Cloak",
+        "star": 2
+      },
+      "CARD_3": {
+        "fr": "Ajuster la selle",
+        "en": "Trim the Saddle",
+        "star": 2
+      },
+      "CARD_4": {
+        "fr": "Polir les bottes",
+        "en": "Polish the Boots",
+        "star": 2
+      },
+      "CARD_5": {
+        "fr": "Nettoyer la cour",
+        "en": "Clean the Courtyard",
+        "star": 2
+      },
+      "CARD_6": {
+        "fr": "Réparer la clôture",
+        "en": "Repair the Fence",
+        "star": 3
+      },
+      "CARD_7": {
+        "fr": "Sortir le pot de fleurs",
+        "en": "Move the Flower Pot",
+        "star": 3
+      },
+      "CARD_8": {
+        "fr": "Entretenir le jardin d'herbes",
+        "en": "Tend the Herb Garden",
+        "star": 4
+      },
+      "CARD_9": {
+        "fr": "Ouvrir la fenêtre à croisillons",
+        "en": "Open Lattice Window",
+        "star": 5
+      }
+    }
+  },
+  "ALBUM_11": {
+    "emoji": "🏛️",
+    "name_fr": "Salle secrète des ruines",
+    "name_en": "Secret Ruins Hall",
+    "cards": {
+      "CARD_1": {
+        "fr": "Entrée du site historique",
+        "en": "Historic Site Entrance",
+        "star": 3
+      },
+      "CARD_2": {
+        "fr": "Fossile de dragon géant",
+        "en": "Giant Dragon Fossil",
+        "star": 3
+      },
+      "CARD_3": {
+        "fr": "Stèle runique",
+        "en": "Runic Stele",
+        "star": 3
+      },
+      "CARD_4": {
+        "fr": "Statues de chevaliers",
+        "en": "Knight Statues",
+        "star": 3
+      },
+      "CARD_5": {
+        "fr": "Ancienne carte du royaume",
+        "en": "Kingdom Old Map",
+        "star": 4
+      },
+      "CARD_6": {
+        "fr": "Badge flottant",
+        "en": "Floating Insignia",
+        "star": 4
+      },
+      "CARD_7": {
+        "fr": "Fresque ancienne",
+        "en": "Ancient Mural",
+        "star": 4
+      },
+      "CARD_8": {
+        "fr": "Vitrine des trésors secrets",
+        "en": "Secret Treasure Display",
+        "star": 5
+      },
+      "CARD_9": {
+        "fr": "Statue du gardien",
+        "en": "Guardian Statue",
+        "star": 5
+      }
+    }
+  },
+  "ALBUM_12": {
+    "emoji": "🌊",
+    "name_fr": "Patrouille côtière",
+    "name_en": "Coastal Patrol",
+    "cards": {
+      "CARD_1": {
+        "fr": "Jetée en bord de mer",
+        "en": "Seaside Pier",
+        "star": 3
+      },
+      "CARD_2": {
+        "fr": "Coquillages des marées",
+        "en": "Tidal Seashells",
+        "star": 3
+      },
+      "CARD_3": {
+        "fr": "Oiseau marin sur le récif",
+        "en": "Reef Seabird",
+        "star": 3
+      },
+      "CARD_4": {
+        "fr": "Phare lointain",
+        "en": "Faraway Lighthouse",
+        "star": 4
+      },
+      "CARD_5": {
+        "fr": "Voilier à quai",
+        "en": "Sailboat Docking",
+        "star": 4
+      },
+      "CARD_6": {
+        "fr": "Filet de pêche et tonneau",
+        "en": "Fishing Net Barrel",
+        "star": 4
+      },
+      "CARD_7": {
+        "fr": "Cape de la brise marine",
+        "en": "Sea Breeze Cloak",
+        "star": 5
+      },
+      "CARD_8": {
+        "fr": "Traces de pas sur le rivage",
+        "en": "Footprints on the Shore",
+        "star": 5
+      },
+      "CARD_9": {
+        "fr": "Port au crépuscule",
+        "en": "Twilight Harbor",
+        "star": 5
+      }
+    }
+  },
+  "ALBUM_13": {
+    "emoji": "🪴",
+    "name_fr": "Culture magique des jeunes pousses",
+    "name_en": "Spell-Based Seedling Cultivation",
+    "cards": {
+      "CARD_1": {
+        "fr": "Étaler le sac de graines",
+        "en": "Lay Out Seed Bag",
+        "star": 3
+      },
+      "CARD_2": {
+        "fr": "Terre fertile au sable étoilé",
+        "en": "Starry Sand Soil",
+        "star": 3
+      },
+      "CARD_3": {
+        "fr": "Planter des graines de fleurs",
+        "en": "Plant Flower Seeds",
+        "star": 3
+      },
+      "CARD_4": {
+        "fr": "Arrosoir à rosée de lune",
+        "en": "Moon Dew Spray",
+        "star": 4
+      },
+      "CARD_5": {
+        "fr": "Panneau en bois marqué",
+        "en": "Mark Wooden Sign",
+        "star": 4
+      },
+      "CARD_6": {
+        "fr": "Serre en verre",
+        "en": "Glass Incubator",
+        "star": 4
+      },
+      "CARD_7": {
+        "fr": "Jeunes pousses",
+        "en": "Tender Sprouts",
+        "star": 5
+      },
+      "CARD_8": {
+        "fr": "Soins des elfes",
+        "en": "Elf Care",
+        "star": 5
+      },
+      "CARD_9": {
+        "fr": "Rempoter une plante",
+        "en": "Repot Plant",
+        "star": 5
+      }
+    }
+  },
+  "ALBUM_14": {
+    "emoji": "🌳",
+    "name_fr": "Le jardin forestier s'éveille",
+    "name_en": "The Forest Garden Awakens",
+    "cards": {
+      "CARD_1": {
+        "fr": "Ruisseau forestier",
+        "en": "Forest Stream",
+        "star": 3
+      },
+      "CARD_2": {
+        "fr": "Bourgeons sur une branche",
+        "en": "Buds on Branch",
+        "star": 3
+      },
+      "CARD_3": {
+        "fr": "Mousse fraîche",
+        "en": "Fresh Moss",
+        "star": 4
+      },
+      "CARD_4": {
+        "fr": "Oiseau portant une brindille",
+        "en": "Bird with Branch",
+        "star": 4
+      },
+      "CARD_5": {
+        "fr": "Écureuil sautant de branche en branche",
+        "en": "Squirrel Leaping Across Branches",
+        "star": 4
+      },
+      "CARD_6": {
+        "fr": "Cerf marchant dans l'herbe",
+        "en": "Deer Treading on the Grass",
+        "star": 5
+      },
+      "CARD_7": {
+        "fr": "Porte de pierre couverte de lianes",
+        "en": "Vine-Covered Stone Gate",
+        "star": 5
+      },
+      "CARD_8": {
+        "fr": "Douce lumière des bois",
+        "en": "Warm Sunshine in the Woodlands",
+        "star": 5
+      },
+      "CARD_9": {
+        "fr": "Bourgeons en fleurs",
+        "en": "Blooming Buds",
+        "star": 5
+      }
+    }
+  },
+  "ALBUM_15": {
+    "emoji": "🧳",
+    "name_fr": "Voyage avant le printemps",
+    "name_en": "Journey Before Spring",
+    "cards": {
+      "CARD_1": {
+        "fr": "Serrer son paquetage",
+        "en": "Tighten Pack",
+        "star": 3
+      },
+      "CARD_2": {
+        "fr": "Départ du chariot",
+        "en": "Carriage Sets Off",
+        "star": 4
+      },
+      "CARD_3": {
+        "fr": "Dernier regard vers les portes",
+        "en": "Looking Back at the Gate",
+        "star": 4
+      },
+      "CARD_4": {
+        "fr": "Relais sur la route de montagne",
+        "en": "Mountain Road Waystation",
+        "star": 4
+      },
+      "CARD_5": {
+        "fr": "Pique-nique au bord de la rivière",
+        "en": "Riverside Picnic",
+        "star": 4
+      },
+      "CARD_6": {
+        "fr": "Passant sur le vieux pont",
+        "en": "Passerby on the Ancient Bridge",
+        "star": 5
+      },
+      "CARD_7": {
+        "fr": "Tour aperçue au loin",
+        "en": "Gazing at the Tall Tower from Afar",
+        "star": 5
+      },
+      "CARD_8": {
+        "fr": "Croquis de voyage",
+        "en": "Travel Sketches",
+        "star": 5
+      },
+      "CARD_9": {
+        "fr": "Envoyer une lettre à la maison",
+        "en": "Send a Letter Home",
+        "star": 5
+      }
+    }
+  }
+}

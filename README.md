@@ -19,10 +19,10 @@ PR here doesn't go live until the app is redeployed with the updated submodule p
 
 ```
 album/
-  structure.json            — the shape: 15 albums × 9 cards, emoji + star rating, no names
-  en.json                    — English album/card names, positionally keyed
-  fr.json                    — French album/card names, same keys, community-filled
-  album_data_season_1.json  — previous season's old-format data, kept for reference
+  album_data_season_3.json  — CURRENT season (winter): names (FR + EN), emoji and stars in one file
+  structure.json            — previous season (autumn): emoji + star rating, no names
+  en.json / fr.json         — previous season (autumn): album/card names
+  album_data_season_1.json  — first season's old-format data, kept for reference
 atkspeed/
   buffs.json                — every ATK Speed talent/insignia/pet/etc. level→% table
   images/                   — buff & pet icons referenced by buffs.json / the app
@@ -31,56 +31,29 @@ tutorials/
   <tutorial-id>/            — one folder per tutorial: data.json + its own images
 ```
 
-Names and structure are split on purpose: **structure.json never needs translating**, and
-**en.json / fr.json never need to worry about star ratings or album order** — a translator
-only ever touches the language files.
+### `album/album_data_season_3.json` (current season)
 
-### `album/structure.json`
-
-One object keyed `ALBUM_1` … `ALBUM_15` (in in-game collection order), each with an `emoji`
-and its 9 cards in order, `CARD_1` … `CARD_9`, each with a `star` rating (1–5):
+One file for the whole season. Albums are keyed `ALBUM_1` … `ALBUM_15` in in-game collection
+order, and each has 9 pictures, `CARD_1` … `CARD_9`, in the order the game shows them:
 
 ```json
 {
   "ALBUM_1": {
-    "emoji": "🍂",
-    "cards": [
-      { "id": "CARD_1", "star": 1 },
-      ...
-    ]
-  }
-}
-```
-
-Edit this file for a seasonal album swap (order/count/star changes) or a rarity correction —
-never for a name change, that belongs in `en.json`.
-
-### `album/en.json` and `album/fr.json`
-
-Same shape, one per language, keyed by the same `ALBUM_N` / `CARD_N` positional IDs as
-`structure.json` — **not** by name, so renaming a card doesn't break its translation:
-
-```json
-{
-  "ALBUM_1": {
-    "name": "An Autumn Adventure",
+    "emoji": "🎆",
+    "name_fr": "En route pour la nouvelle année",
+    "name_en": "Embark on a New Year",
     "cards": {
-      "CARD_1": "Letter from the Autumn Wind",
-      ...
+      "CARD_1": { "fr": "Cloche matinale de la ville royale", "en": "Royal City Morning Bell", "star": 1 }
     }
   }
 }
 ```
 
-- To translate: open `fr.json`, find the same `ALBUM_N` / `CARD_N` key you see filled in
-  `en.json`, and fill in the matching French value.
-- Leave a value as `""` (empty string) if you don't have a translation yet — the app falls
-  back to English automatically. Partial PRs (a handful of albums, not all 135 cards) are
-  welcome.
-- When a seasonal swap changes `structure.json`'s card count or order, `en.json` gets updated
-  to match (new English names at those positions) — `fr.json` entries at those same
-  positions become stale and should be re-translated, but nothing breaks in the meantime
-  since a stale/missing translation just falls back to English.
+- `fr` / `en` — the picture name exactly as shown in that language version of the game.
+- `star` — rarity, 1 to 5.
+- Keys are positions, not names: don't reorder them, players' collections are stored by position.
+
+The other files in `album/` are previous seasons, kept for reference. The app no longer reads them.
 
 ### `atkspeed/buffs.json`
 
